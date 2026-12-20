@@ -1,11 +1,11 @@
 [project]
 name = "medmodels"
 version = "0.4.9"
-description = "Limebit Medmodels Package"
+description = "Deprecated, development has moved to github.com/medmodels"
 readme = "README.md"
 requires-python = ">=3.10"
 classifiers = [
-    'Development Status :: 3 - Alpha',
+    'Development Status :: 7 - Inactive',
     'Intended Audience :: Developers',
     'Intended Audience :: Healthcare Industry',
     'Intended Audience :: Science/Research',
@@ -33,6 +33,11 @@ dependencies = [
     "scikit-learn>=1.5.0",
     "scipy>=1.6.1",
 ]
+
+[project.urls]
+medmodels = "https://github.com/medmodels"
+graphrecords = "https://github.com/medmodels/graphrecords"
+medrecords = "https://github.com/medmodels/medrecords"
 
 [dependency-groups]
 tests = ["pytest>=8.2.2", "coverage[toml]>=7.6.1"]

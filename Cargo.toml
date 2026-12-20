@@ -8,7 +8,7 @@ edition = "2021"
 repository = "https://github.com/limebit/medmodels"
 license = "BSD-3-Clause"
 readme = "README.md"
-description = "Limebit MedModels Crate"
+description = "Deprecated, development has moved to github.com/medmodels"
 
 [workspace.dependencies]
 hashbrown = { version = "0.14.5", features = ["serde"] }

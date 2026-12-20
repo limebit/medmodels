@@ -53,14 +53,14 @@ build-dev: install-dev
 	$(UV_LOC) run maturin develop
 
 test: install-tests
-	$(UV_LOC) run pytest -vv -W error
+	$(UV_LOC) run pytest -vv -W error -W "ignore:medmodels is deprecated:FutureWarning"
 	cargo test
 
 test-python-coverage: install-tests
 	$(UV_LOC) run tests/coverage_report.py table
 
 test-python-coverage-non-isolated: install-tests
-	$(UV_LOC) run coverage run -m pytest -vv -W error
+	$(UV_LOC) run coverage run -m pytest -vv -W error -W "ignore:medmodels is deprecated:FutureWarning"
 	$(UV_LOC) run coverage report -m
 
 docs: install-docs

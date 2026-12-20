@@ -34,5 +34,5 @@ jobs:
 
       - name: Run tests
         run: |
-          uv run pytest -W error
+          uv run pytest -W error -W "ignore:medmodels is deprecated:FutureWarning"
           cargo test

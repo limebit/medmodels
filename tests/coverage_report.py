@@ -125,6 +125,8 @@ def main() -> None:
                     "-q",
                     "--disable-warnings",
                     "-W error",
+                    "-W",
+                    "ignore:medmodels is deprecated:FutureWarning",
                 ],
                 check=True,
             )
