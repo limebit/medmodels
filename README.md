@@ -1,3 +1,4 @@
+> [!WARNING]
 > **medmodels is no longer maintained.** Development has moved to the [medmodels](https://github.com/medmodels) organization. `MedRecord` continues in [graphrecords](https://github.com/medmodels/graphrecords) (general purpose) and [medrecords](https://github.com/medmodels/medrecords) (medical).
 
 <div align="center">
