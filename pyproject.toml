@@ -1,6 +1,6 @@
 [project]
 name = "medmodels"
-version = "0.4.9"
+version = "0.4.10"
 description = "Deprecated, development has moved to github.com/medmodels"
 readme = "README.md"
 requires-python = ">=3.10"
